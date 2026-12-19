@@ -1,0 +1,40 @@
+<div class="container">
+    <h1 class="mt-3">Add Blog Post</h1>
+    <form [formGroup]="addblopostform" (click)="Onsubmit()">
+      <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input type="text" class="form-control" formControlName="title">
+      </div>
+       <div class="mb-3">
+        <label class="form-label">Shortdescription</label>
+        <input type="text" class="form-control" formControlName="shortdescription">
+      </div>
+       <div class="mb-3">
+        <label class="form-label">Content</label>
+        <textarea class="form-control" formControlName="content" rows="=5"></textarea>
+       </div>
+       <div class="mb-3">
+        <label class="form-label">FeatureImageURL</label>
+        <input type="text" class="form-control" formControlName="FeatureImageURL">
+      </div>
+       <div class="mb-3">
+        <label class="form-label">URLHandle</label>
+        <input type="text" class="form-control" formControlName="URLHandle">
+      </div>
+       <div class="mb-3">
+        <label class="form-label">publishedDate</label>
+        <input type="date" class="form-control" formControlName="publishedDate">
+      </div>
+       <div class="mb-3">
+        <label class="form-label">Author</label>
+        <input type="text" class="form-control" formControlName="Author">
+      </div>
+       <div class="mb-3">
+      <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="isVisible" formControlName="isVisible">
+        <label class="form-check-label" for="isVisible">Is Visible ?</label>
+      </div>
+      <button type="submit">Save</button>
+      </div>
+    </form>
+</div>
